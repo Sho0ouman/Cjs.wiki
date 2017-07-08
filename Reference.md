@@ -4,7 +4,6 @@
 ## Table of Contents:
 1. [Objects](#1-objects).
 2. [Methods](#2-methods).
-3. [Errors](#3-errors).
 
 ***
 ## 1. Objects:
@@ -55,12 +54,3 @@ types).
 #### Return value:
 * In registration: cjs main object.
 * In calling: the return value of the function. 
-#### Example:
-Registration syntax:
-    try {
-        C.Function();
-    }catch (e){
-        window.cjsConfig.reInit('myObj');
-    }
-***
-## 3. Errors:
