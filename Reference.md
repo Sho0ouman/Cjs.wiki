@@ -6,10 +6,10 @@
 2. [Errors](#2-errors).
 
 ***
-### 1. Objects:
-#### - cjsConfig:
+## 1. Objects:
+### - cjsConfig:
 **cjsConfig** object allows to configure **C** object.
-##### Syntax:
-  window.cjsConfig
+#### Syntax:
+    window.cjsConfig
 ***
 ### 2. Errors:
