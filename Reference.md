@@ -57,8 +57,10 @@ types).
 * In calling: the return value of the function. 
 #### Example:
 Registration syntax:
-    C.Function("greet",[],"void",function(){
-        console.log('Hello Cjs');
-    })
+    try {
+        C.Function();
+    }catch (e){
+        window.cjsConfig.reInit('myObj');
+    }
 ***
 ## 3. Errors:
