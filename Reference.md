@@ -8,8 +8,10 @@
 ***
 ## 1. Objects:
 ### - cjsConfig:
-**cjsConfig** object allows to configure **C** object.
+_cjsConfig_ object allows to configure **C** object.
 #### Syntax:
     window.cjsConfig
+#### Methods:
+- [cjsConfig.reInit()](): changes the name of C object (the main object of Cjs).
 ***
 ### 2. Errors:
