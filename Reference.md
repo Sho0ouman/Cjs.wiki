@@ -7,6 +7,8 @@
 
 ***
 ### 1. Objects:
-
+#### - cjsConfig:
+         **cjsConfig** object allows to configure **C** object.
+       ##### Syntax: `window.cjsConfig`
 ***
 ### 2. Errors:
