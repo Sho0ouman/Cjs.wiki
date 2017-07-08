@@ -28,7 +28,7 @@ The _cjsConfig.reInit()_ method reassigns the main object of _cjs_ from C to ano
 #### Syntax:
     cjsConfig.reInit(newVariableName);
 #### Parameters:
-- _newVariableName_ (string): is the new name wanted to be used instead of _C_.
+* _newVariableName_ (string): is the new name wanted to be used instead of _C_.
 #### Return value:
  undefined
 #### Example:
