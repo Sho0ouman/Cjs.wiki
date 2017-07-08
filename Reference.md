@@ -57,18 +57,8 @@ types).
 * In calling: the return value of the function. 
 #### Example:
 Registration syntax:
-    C.Function('greet',[],'void',function(){
+    C.Function("greet",[],"void",function(){
         console.log('Hello Cjs');
     })
-    .Function('greet',['string'],'void',function(name){
-        console.log('Hello ' + name);
-    })
-    .Function('greet',['string','string'],'void',function(greetWord,name){
-        console.log(greetWord + " " + name);
-    });
-Calling syntax:
-    C.Function('greet'); or C.Function('greet',[]); ===> 'Hello Cjs'
-    C.Function('greet',['World']); ===> 'Hello World'
-    C.Function('greet',['Hi','John']); ===> 'Hi John'
 ***
 ## 3. Errors:
