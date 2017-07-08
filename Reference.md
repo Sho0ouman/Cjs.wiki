@@ -13,14 +13,14 @@ _cjsConfig_ object allows to configure **C** object.
 #### Syntax:
     window.cjsConfig;
 #### Methods:
-- [cjsConfig.reInit()](--cjsconfigreinit): changes the name of C object (the main object of Cjs).
+- [cjsConfig.reInit()](#--cjsconfigreinit): changes the name of C object (the main object of Cjs).
 
 ### - C:
 _C_ object is the main object of Cjs which offers all features of Cjs. _C_ object implements a singleton design pattern.   
 #### Syntax:
     window.C;
 #### Methods:
-- [C.Function()](--cfunction): register or call a function with overloading feature.
+- [C.Function()](#--cfunction): register or call a function with overloading feature.
 ***
 ## 2. Methods:
 ### - cjsConfig.reInit():
@@ -57,18 +57,18 @@ types).
 * In calling: the return value of the function. 
 #### Example:
 Registration syntax:
-    C.Function('greet',[],'void',function(){
-        console.log('Hello Cjs');
-    })
-    .Function('greet',['string'],'void',function(name){
-        console.log('Hello ' + name);
-    })
-    .Function('greet',['string','string'],'void',function(greetWord,name){
-        console.log(greetWord + " " + name);
-    });
+`    C.Function('greet',[],'void',function(){`
+        `console.log('Hello Cjs');`
+    `})`
+    `.Function('greet',['string'],'void',function(name){`
+        `console.log('Hello ' + name);`
+    `})`
+    `.Function('greet',['string','string'],'void',function(greetWord,name){`
+        `console.log(greetWord + " " + name);`
+    `});`
 Calling syntax:
-    C.Function('greet'); or C.Function('greet',[]); ===> 'Hello Cjs'
-    C.Function('greet',['World']); ===> 'Hello World'
-    C.Function('greet',['Hi','John']); ===> 'Hi John'
+`    C.Function('greet'); or C.Function('greet',[]); ===> 'Hello Cjs'`
+    `C.Function('greet',['World']); ===> 'Hello World'`
+    `C.Function('greet',['Hi','John']); ===> 'Hi John'`
 ***
 ## 3. Errors:
