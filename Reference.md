@@ -28,7 +28,7 @@ The _cjsConfig.reInit()_ method reassigns the main object of _cjs_ from C to ano
 #### Syntax:
     cjsConfig.reInit(newVariableName);
 #### Parameters:
-_newVariableName_ (string): is the new name wanted to be used instead of _C_.
+- _newVariableName_ (string): is the new name wanted to be used instead of _C_.
 #### Return value:
  undefined
 #### Example:
@@ -44,14 +44,14 @@ The _C.Function()_ method registers a function to cjs with a specific name, over
     To register: C.Function(functionName,overloadings,returnType,callback);
     To call: C.Function(functionName,params);
 #### Parameters:
-_functionName_ (string): the name of function want to be registered or called. Cjs accepts reserved keyword as functionName.
-_overloadings_ (string []): the value types of function parameters to implement the required overloading. The 
+- _functionName_ (string): the name of function want to be registered or called. Cjs accepts reserved keyword as functionName.
+- _overloadings_ (string []): the value types of function parameters to implement the required overloading. The 
 supported types are: ["string", "number", "date", "boolean", "array", "object", "function", "regexp", "symbol", 
 "error", "null", "undefined"]. The max length of overloading array is 100.  
-_returnType_ (string): the expected type to be returned from this function (void or any one of previous supported 
+- _returnType_ (string): the expected type to be returned from this function (void or any one of previous supported 
 types).
-_callback_ (function): the body of the function which should take the same number of overloading array.
-_params_ ([]): array of values to be passed to the function.
+- _callback_ (function): the body of the function which should take the same number of overloading array.
+- _params_ ([]): array of values to be passed to the function.
 #### Return value:
  In registration: cjs main object.
  In calling: the return value of the function. 
